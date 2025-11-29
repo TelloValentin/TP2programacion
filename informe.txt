@@ -1,0 +1,16 @@
+Informe
+
+1 Cumplimiento de consignas
+- Se reemplazaron arrays por ListaEnlazada en Estudiante, Profesor y Universidad.
+- Los métodos recursivos trabajan con Nodo (ej.: cálculo de promedio en Estudiante).
+- Se implementó inserción ordenada en la lista para mantener el orden por apellido.
+- Para búsqueda binaria se convierte la lista a array (método convertirAArray) y se realiza la búsqueda sobre el arreglo.
+- Se corrigió un error de sintaxis en main y se añadieron datos de prueba.
+
+2 Archivos principales entregados
+- Main.java (contiene todas las clases: Nodo, ListaEnlazada, Materia, Estudiante, Profesor, Universidad y el main).
+
+3 Cómo compilar y ejecutar (PowerShell, Windows)
+javac c:\Users\Valentin\Desktop\tp-2-programacion\Main.java
+java -cp c:\Users\Valentin\Desktop\tp-2-programacion Main
+
